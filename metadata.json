@@ -1,0 +1,6 @@
+{
+  "name": "상지서울 통합경영시스템",
+  "description": "상지서울건축사사무소 통합경영관리시스템 - 경영분석, 프로젝트·실행계획서, 협력업체 원가통제, 주간보고, 손익·월수금 관리",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
